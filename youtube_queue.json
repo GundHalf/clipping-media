@@ -798,6 +798,20 @@
    "campaign": "Let Him Mansplain Podcast Clipping (ClipLaunch)",
    "status": "queued",
    "youtube_video_id": null
+  },
+  {
+   "id": "2026-12-01_jw_21",
+   "channel": "killfeedwire",
+   "video_url": "https://gundhalf.github.io/clipping-media/2026-12-01/jw_21_gta6_ending.mp4",
+   "publish_at": "2026-12-01T20:30:00Z",
+   "category_id": "20",
+   "made_for_kids": false,
+   "contains_paid_promotion": false,
+   "title": "Jason reacts to the GTA 6 ending | JasonTheWeen",
+   "description": "Jason and Marlon react to the GTA 6 ending 😱 Did it get you too? #JasonTheWeen #gta6 #streamer\n\nCredit: twitch.tv/jasontheween",
+   "campaign": "$9,000 Jason Pool (Reach)",
+   "status": "queued",
+   "youtube_video_id": null
   }
  ]
 }
