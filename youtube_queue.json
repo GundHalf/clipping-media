@@ -814,7 +814,35 @@
    "youtube_video_id": null
   },
   {
+   "id": "2026-12-01_jw_21c",
+   "channel": "killfeedwire",
+   "video_url": "https://gundhalf.github.io/clipping-media/2026-12-01/jw_21_gta6_ending.mp4",
+   "publish_at": "2026-12-01T20:30:00Z",
+   "category_id": "20",
+   "made_for_kids": false,
+   "contains_paid_promotion": false,
+   "title": "Jason reacts to the GTA 6 ending | JasonTheWeen",
+   "description": "Jason and Marlon react to the GTA 6 ending 😱 Did it get you too? #JasonTheWeen #gta6 #streamer\n\nCredit: twitch.tv/jasontheween",
+   "campaign": "$9,000 Jason Pool (Reach)",
+   "status": "queued",
+   "youtube_video_id": null
+  },
+  {
    "id": "2026-12-02_kw_01",
+   "channel": "killfeedwire",
+   "video_url": "https://gundhalf.github.io/clipping-media/2026-12-02/kw_01_soccer_rain.mp4",
+   "publish_at": "2026-12-02T16:00:00Z",
+   "category_id": "20",
+   "made_for_kids": false,
+   "contains_paid_promotion": false,
+   "title": "It started raining soccer balls at Jason's house 😭 | JasonTheWeen",
+   "description": "Soccer balls started falling out of the sky 😭 Where did they even come from? #JasonTheWeen #streamer #twitchclips\n\nCredit: twitch.tv/jasontheween",
+   "campaign": "",
+   "status": "queued",
+   "youtube_video_id": null
+  },
+  {
+   "id": "2026-12-02_kw_01c",
    "channel": "killfeedwire",
    "video_url": "https://gundhalf.github.io/clipping-media/2026-12-02/kw_01_soccer_rain.mp4",
    "publish_at": "2026-12-02T16:00:00Z",
@@ -968,6 +996,20 @@
    "youtube_video_id": null
   },
   {
+   "id": "2026-12-03_kw_11c",
+   "channel": "killfeedwire",
+   "video_url": "https://gundhalf.github.io/clipping-media/2026-12-03/kw_11_own_tournament.mp4",
+   "publish_at": "2026-12-03T20:00:00Z",
+   "category_id": "20",
+   "made_for_kids": false,
+   "contains_paid_promotion": false,
+   "title": "Chat wants him out of his own tournament 💀 | JasonTheWeen",
+   "description": "Chat wants Jason OUT of his own tournament 💀 Should he commentate instead? #JasonTheWeen #valorant #streamer\n\nCredit: twitch.tv/jasontheween",
+   "campaign": "",
+   "status": "queued",
+   "youtube_video_id": null
+  },
+  {
    "id": "2026-12-03_lhm_17",
    "channel": "wentliveclips",
    "video_url": "https://gundhalf.github.io/clipping-media/2026-12-03/lhm_17_first_date.mp4",
@@ -1011,6 +1053,20 @@
   },
   {
    "id": "2026-12-04_kw_06",
+   "channel": "killfeedwire",
+   "video_url": "https://gundhalf.github.io/clipping-media/2026-12-04/kw_06_wake_up.mp4",
+   "publish_at": "2026-12-04T18:00:00Z",
+   "category_id": "20",
+   "made_for_kids": false,
+   "contains_paid_promotion": false,
+   "title": "Waking him up the Jason way 😭 | JasonTheWeen",
+   "description": "Waking him up the Jason way 😭 Would you be mad? #JasonTheWeen #streamer #twitchclips\n\nCredit: twitch.tv/jasontheween",
+   "campaign": "",
+   "status": "queued",
+   "youtube_video_id": null
+  },
+  {
+   "id": "2026-12-04_kw_06c",
    "channel": "killfeedwire",
    "video_url": "https://gundhalf.github.io/clipping-media/2026-12-04/kw_06_wake_up.mp4",
    "publish_at": "2026-12-04T18:00:00Z",
